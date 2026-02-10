@@ -1,7 +1,7 @@
 import streamlit as st
 
 # Configurazione della pagina
-st.set_page_config(page_title="Calcolatore Variazione V5.1", layout="wide")
+st.set_page_config(page_title="Calcolatore Variazione V6", layout="wide")
 
 # --- CSS PER STILIZZAZIONE ---
 st.markdown("""
